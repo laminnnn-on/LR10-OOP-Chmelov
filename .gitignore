@@ -1,0 +1,16 @@
+# Compiled binaries
+phone
+ticket
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE / editor
+.vscode/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
