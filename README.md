@@ -33,3 +33,4 @@ g++ main.cpp -o phone -std=c++17
 
 - Репозиторій: https://github.com/laminnnn-on/LR10-OOP-Chmelov
 - Попередня робота (ЛР №9): https://github.com/laminnnn-on/LR9-OOP-Chmelov
+- Наступна робота (ЛР №11): https://github.com/laminnnn-on/LR11-OOP-Chmelov
